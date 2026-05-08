@@ -1,0 +1,8 @@
+﻿Build started at 05:36...
+1>------ Build started: Project: ConsoleApplication1, Configuration: Debug x64 ------
+1>ConsoleApplication1.cpp
+1>C:\Users\jkubi\source\repos\ConsoleApplication1\ConsoleApplication1\ConsoleApplication1.cpp(29,57): warning C4390: ';': empty controlled statement found; is this the intent?
+1>ConsoleApplication1.vcxproj -> C:\Users\jkubi\source\repos\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
+1>Done building project "ConsoleApplication1.vcxproj".
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 05:36 and took 04.090 seconds ==========
